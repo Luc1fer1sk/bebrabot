@@ -8,7 +8,7 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 
 # Вставьте ваш токен от @BotFather или задайте его в переменных окружения (Environment) хостинга
-BOT_TOKEN = os.getenv("BOT_TOKEN", "ВСТАВЬТЕ_СЮДА_ВАШ_ТОКЕН")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9060149264:AAE5s3tMOXMiseD0JwVlpZgduM4gXB2QCfw")
 
 # Настройка логирования, чтобы видеть события в консоли Bot-Hosting
 logging.basicConfig(
